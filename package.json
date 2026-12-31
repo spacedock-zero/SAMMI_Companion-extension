@@ -1,7 +1,7 @@
 {
 	"name": "sammi-companion-extension",
 	"private": true,
-	"version": "0.0.0",
+	"version": "0.1.18-alpha",
 	"type": "module",
 	"scripts": {
 		"dev": "vite",

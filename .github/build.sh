@@ -63,7 +63,8 @@ done <sammi-companion.sef
 
 if [ "$html_placeholder_found" -eq 1 ] && [ "$deck_data_placeholder_found" -eq 1 ] && [ "$script_placeholder_found" -eq 1 ] && [ "$command_placeholder_found" -eq 1 ]; then
 	echo "HTML content, Deck data, Script, and Command inserted successfully."
-	mv "$temp_output" sammi-companion.built.sef
+	mkdir -p dist
+	mv "$temp_output" dist/sammi-companion.sef
 else
 	echo "Missing placeholders in template." >&2
 	echo "Status: HTML=$html_placeholder_found, Deck=$deck_data_placeholder_found, Script=$script_placeholder_found, Command=$command_placeholder_found"

@@ -6,8 +6,9 @@ const COMPANION_MAIN = () => {
 	if (!companionPortInput) return;
 	if (!companionHostInput) return;
 
-	const saved_companion_port = parseInt(localStorage.getItem('companion_port') ?? '')
-	if (!saved_companion_port || isNaN(saved_companion_port)) {
+	let saved_companion_port = parseInt(localStorage.getItem('companion_port') ?? '', 10)
+	if (!saved_companion_port || Number.isNaN(saved_companion_port)) {
+		saved_companion_port = 19135
 		localStorage.setItem('companion_port', '19135')
 	}
 
